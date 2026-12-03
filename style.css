@@ -51,6 +51,16 @@ header a {
   letter-spacing: -0.108px;
 }
 
+main {
+  max-width: 1440px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  margin-inline: auto;
+}
+
 .generation {
   /* background-color: red; */
 
@@ -171,4 +181,119 @@ header a {
 .cards {
   display: flex;
   padding-bottom: 90px;
+}
+
+.video {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* background-color: #fafafa; */
+}
+
+.video video {
+  width: 984px;
+  height: 568px;
+  aspect-ratio: 123/71;
+  padding-top: 68px;
+}
+
+.table {
+  max-width: 1440px;
+  min-height: 536px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f5f7;
+}
+
+.table .list {
+  display: flex;
+  flex-direction: column;
+  /* align-items: flex-start; */
+  gap: 24px;
+
+  margin-block: 104px 16px;
+
+  color: #3e484e;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.table table {
+  display: flex;
+  padding-left: 74px;
+  background-color: red;
+}
+
+.hero {
+  background-color: #fafafa;
+  /* max-width: 1440px; */
+  padding-top: 32px;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.hero audio {
+  margin-inline: auto;
+}
+
+.hero h2 {
+  color: #2d314d;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: 64px;
+  letter-spacing: -0.714px;
+  padding-top: 34px;
+}
+
+.hero-cards {
+  display: flex;
+  gap: 36px;
+  justify-content: center;
+  align-items: center;
+  padding-top: 52px;
+}
+
+.hero-card {
+  border-radius: 5px;
+  background-color: #ffffff;
+  max-width: 306px;
+}
+
+.hero-cont {
+  display: flex;
+  flex-direction: column;
+  padding-inline: 28px;
+}
+
+.hero-cont :nth-child(1) {
+  color: #9597a5;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: -0.156px;
+  padding-top: 24px;
+}
+
+.hero-cont h4 {
+  color: #2d314d;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 20px;
+  letter-spacing: -0.286px;
+  padding-top: 16px;
+  padding-bottom: 8px;
+}
+
+.hero-cont :nth-child(3) {
+  color: #9597a5;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 18px;
+  letter-spacing: -0.203px;
+  padding-bottom: 29px;
 }
