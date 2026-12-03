@@ -12,4 +12,37 @@ body {
   min-height: 100vh;
   line-height: 1.5;
   font-family: Arial, sans-serif;
+  /* background-color: red; */
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+header {
+  min-height: 80px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background-color: #fff;
+}
+
+header img {
+  margin-left: 165px;
+  margin-block: 33px 27px;
+}
+
+header ul {
+  padding-right: 165px;
+  display: flex;
+  gap: 30px;
+}
+
+header li {
+  list-style: none;
+
+  color: #9597a5;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: -0.108px;
 }
