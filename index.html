@@ -102,10 +102,39 @@
         </div>
 
         <table>
-          <th>name</th>
-          <th>age</th>
-          <th>country</th>
-          <td>john smith</td>
+          <thead>
+            <tr>
+              <th>NAME</th>
+              <th>AGE</th>
+              <th>COUNTRY</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>JOHN SMITH</td>
+              <td>32</td>
+              <td>USA</td>
+            </tr>
+
+            <tr>
+              <td>HARRY DEPP</td>
+              <td>20</td>
+              <td>BRAZIL</td>
+            </tr>
+
+            <tr>
+              <td>RAM KRISHNA</td>
+              <td>50</td>
+              <td>NEPAL</td>
+            </tr>
+
+            <tr>
+              <td>DIMITRI UZNADZE</td>
+              <td>35</td>
+              <td>GEORGIS</td>
+            </tr>
+          </tbody>
         </table>
       </section>
 
@@ -171,26 +200,53 @@
         </div>
 
         <div class="sign-up">
+          <h2>Contact Us</h2>
           <form>
-            <form>
-              <div>
-                <label for="name">First Name</label>
-                <input type="name" />
-              </div>
+            <div class="form-group">
+              <label for="name">First Name</label>
+              <input type="name" />
+            </div>
 
-              <div>
-                <label for="name">Last Name</label>
-                <input type="name" />
-              </div>
+            <div class="form-group">
+              <label for="name">Last Name</label>
+              <input type="name" />
+            </div>
 
-              <div>
-                <label for="email">Email Address</label>
-                <input type="email" />
-              </div>
-            </form>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" />
+            </div>
+
+            <div class="message-box">
+              <label for="message">Message</label>
+              <textarea></textarea>
+            </div>
+
+            <div class="checkbox">
+              <input type="checkbox" id="consent" />
+              <label for="consent"
+                >I consent to being contacted by the team *</label
+              >
+            </div>
+
+            <button type="submit">Submit</button>
           </form>
         </div>
       </section>
     </main>
+
+    <footer>
+      <div class="icons">
+        <img src="./icones/Group 9.svg" alt="logo" />
+
+        <div>
+          <img src="./icones/icon-facebook.svg" alt="" />
+          <img src="/icones/icon-youtube.svg" alt="" />
+          <img src="./icones/icon-twitter.svg" alt="" />
+          <img src="./icones/icon-pinterest.svg" alt="" />
+          <img src="./icones/icon-instagram.svg" alt="" />
+        </div>
+      </div>
+    </footer>
   </body>
 </html>
